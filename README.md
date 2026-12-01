@@ -18,9 +18,9 @@
 | Projet | Description | Technologies |
 |---|---|---|
 | **[Plateforme DevSecOps DOP](https://github.com/yasser-ch/DOP-Platform)** | Digitalisation de la déclaration obligatoire du patrimoine : 11 microservices, pipeline CI/CD avec SAST, DAST et scan d'images | Spring Boot, Docker, Kubernetes, Jenkins, SonarQube, OWASP ZAP, Trivy |
-| **[SOC & SOAR basé sur l'IA]()** | Détection d'anomalies par Isolation Forest sur Splunk, gestion d'incidents et Threat Intelligence | Splunk, Python, TheHive, Cortex, MISP, OpenCTI |
+| **SOC & SOAR basé sur l'IA** | Détection d'anomalies par Isolation Forest sur Splunk, gestion d'incidents et Threat Intelligence | Splunk, Python, TheHive, Cortex, MISP, OpenCTI |
 | **[CRM Hydrocarbures](https://github.com/zkrmyeyes/hydro-crm)** | Architecture microservices sécurisée : IAM, OAuth2/OIDC, API Gateway | Spring Boot, Keycloak, WSO2, Docker |
-| **[Applications Android](LIEN-VERS-LE-DEPOT)** | Labs de développement mobile (convertisseur, fragments, etc.) | Java, Android |
+| **[Applications Android](https://github.com/zkrmyeyes/LAB5-Convertisseur-Android)** | Labs de développement mobile (convertisseur, fragments, etc.) | Java, Android |
 
 ## 🧰 Compétences
 
